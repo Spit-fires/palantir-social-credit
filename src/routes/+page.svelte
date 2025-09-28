@@ -36,4 +36,7 @@
             <Button class="font-['OPTIBankGothic-Light'] text-2xl" type="submit">Submit</Button>
         </div>
     </form>
+    <footer class="font-['OPTIBankGothic'] text-lg mt-auto border-t-2 ">
+        Developed by Fahad Hossain
+    </footer>
 </div>
