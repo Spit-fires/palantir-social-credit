@@ -104,7 +104,7 @@
             <p class="text-base font-medium tracking-[0.32px] leading-6 font-['OPTIBankGothic-Light'] text-neutral-300">
                 {name}
                 <br>
-                {goyim_id}
+                G-{goyim_id ? `${goyim_id.slice(0, Math.ceil(goyim_id.length / 2))}-${goyim_id.slice(Math.ceil(goyim_id.length / 2))}` : ''}
                 <br>
                 {kosher_tier}
                 <br>
